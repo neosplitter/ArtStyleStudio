@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ArtStyle Studio V23.6 – Signature Collection</title>
+<title>ArtStyle Studio V26 – Visual Edition</title>
 <style>
 :root{
   --bg:#080a10;--bg2:#101524;--card:#151a28;--card2:#20263a;
@@ -678,7 +678,107 @@ body.xmas-mode .v18-home{display:none!important}body.xmas-mode main>*:not(#xmasS
 .v25-director-actions{display:flex;gap:9px}.v25-director-actions button{flex:1;background:linear-gradient(135deg,#e6d1a2,#b28a4d)!important;color:#17130c!important;border:0!important;border-radius:10px;padding:11px;font-weight:800;font-size:12px}.v25-director-actions .v25-clear{background:#25282a!important;color:#e8dfce!important;border:1px solid #5c574b!important}
 #v25DirectorStatus{font-size:10px;color:#b8b1a3;margin-top:10px;line-height:1.4}
 @media(max-width:420px){.v25-director-fields{grid-template-columns:1fr}.v25-mix-picks{grid-template-columns:1fr}.v25-director-actions{flex-direction:column}}
-</style></head>
+</style>
+<style id="artstyle-v26-visual-edition">
+/* V26 · VISUAL EDITION — echte fotografische Kategorie-Hintergründe */
+:root{
+ --v26-gold:#e8c98e;--v26-cream:#f6efe2;--v26-ink:#090b10;
+}
+body{background:#080a0e!important;color:var(--v26-cream)}
+body:before{background:radial-gradient(ellipse at 50% 0%,rgba(190,151,91,.12),transparent 48%),linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.35))!important}
+header{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:
+ linear-gradient(90deg,rgba(5,8,13,.92),rgba(5,8,13,.62) 55%,rgba(5,8,13,.82)),
+ url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85") center 48%/cover!important;
+ border-bottom:1px solid rgba(232,201,142,.35)!important;
+ box-shadow:0 16px 48px #0009!important;
+ padding:20px 16px 28px!important;
+}
+header .logo{filter:drop-shadow(0 3px 14px #000);font-size:38px!important}
+header h1{font-family:Georgia,serif!important;letter-spacing:.025em;text-shadow:0 3px 18px #000;font-size:clamp(28px,6vw,42px)!important}
+header .name{color:var(--v26-gold)!important;letter-spacing:.2em;text-transform:uppercase;font-size:12px!important}
+header .subtitle{color:#e1d6c3!important}
+main{max-width:1180px!important}
+.hero,.v25-command{
+ background:
+ linear-gradient(105deg,rgba(8,10,15,.94),rgba(8,10,15,.72) 58%,rgba(8,10,15,.5)),
+ url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85") center/cover!important;
+ border:1px solid rgba(232,201,142,.24)!important;
+ box-shadow:0 18px 48px #0008!important;
+ border-radius:23px!important;
+}
+.v25-command{padding:23px!important}
+.v25-eyebrow,.dashboard-kicker,.v18-kicker{color:var(--v26-gold)!important;letter-spacing:.19em!important}
+.v25-command h2,.dashboard-heading h2,.v18-intro h2{font-family:Georgia,serif!important;color:#fff!important;letter-spacing:.015em}
+.v25-command>p{color:#e0d8ca!important}
+.v25-command-grid button{
+ position:relative;isolation:isolate;overflow:hidden;min-height:145px!important;
+ justify-content:flex-end!important;padding:15px!important;
+ border:1px solid rgba(255,255,255,.22)!important;border-radius:17px!important;
+ background-color:#17191e!important;background-size:cover!important;background-position:center!important;
+ box-shadow:0 9px 26px #0008!important;transition:transform .2s,border-color .2s!important;
+}
+.v25-command-grid button:before{
+ content:"";position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(0deg,rgba(3,5,9,.94),rgba(3,5,9,.36) 70%,rgba(3,5,9,.12));
+}
+.v25-command-grid button:nth-child(1){background-image:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85")!important}
+.v25-command-grid button:nth-child(2){background-image:url("https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=900&q=85")!important}
+.v25-command-grid button:nth-child(3){background-image:url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=900&q=85")!important}
+.v25-command-grid button:nth-child(4){background-image:url("https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85")!important}
+.v25-command-grid button span,.v25-command-grid button b,.v25-command-grid button small{position:relative;z-index:1;text-shadow:0 2px 8px #000!important}
+.v25-command-grid button b{font-family:Georgia,serif!important;color:#fff!important;font-size:15px!important}
+.v25-command-grid button small{color:#e5dfd4!important;font-size:10px!important}
+.v25-command-grid button:hover{transform:translateY(-3px);border-color:var(--v26-gold)!important}
+.v25-bottom{border-color:rgba(232,201,142,.25)!important}
+.v25-bottom span{color:var(--v26-gold)!important}
+.v25-bottom button{background:linear-gradient(135deg,#f0ddb4,#b58c50)!important;color:#17120b!important}
+.studio-dashboard,.dashboard-heading{color:#f4eee3!important}
+.studio-tiles{gap:14px!important}
+.studio-tile{
+ min-height:176px!important;padding:17px!important;justify-content:flex-end!important;
+ background-size:cover!important;background-position:center!important;
+ border:1px solid rgba(255,255,255,.2)!important;border-radius:18px!important;
+ box-shadow:0 12px 30px #0008!important;
+}
+.studio-tile:before{
+ background:linear-gradient(0deg,rgba(4,6,10,.96),rgba(4,6,10,.53) 64%,rgba(4,6,10,.08))!important;
+}
+.studio-tile .tile-emoji{font-size:22px!important}
+.studio-tile .tile-name{font-family:Georgia,serif!important;font-size:17px!important;color:#fff!important}
+.studio-tile .tile-desc{color:#e2ddd4!important;font-size:11px!important;line-height:1.4}
+.studio-tile .tile-arrow{color:var(--v26-gold)!important}
+.tile-beauty{background-image:url("https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=85")!important}
+.tile-space{background-image:url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85")!important}
+.tile-worlds{background-image:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=85")!important}
+.tile-photo{background-image:url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85")!important}
+.tile-broken{background-image:url("https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1000&q=85")!important}
+.tile-africa{background-image:url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85")!important}
+.tile-trains{background-image:url("https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=85")!important}
+.v18-card{
+ border:1px solid rgba(232,201,142,.22)!important;
+ box-shadow:0 12px 30px #0008!important;
+ background:#111318!important;
+}
+.v18-card img{height:150px!important;filter:saturate(.9) contrast(1.05)!important}
+.v18-card-body{background:linear-gradient(145deg,#17191e,#101115)!important}
+.v18-card strong{color:#f0dcb8!important;font-family:Georgia,serif!important}
+.v18-card .v18-arrow{color:var(--v26-gold)!important}
+.card,.visual-option,.film-option{border-color:rgba(232,201,142,.22)!important}
+.card-thumb{filter:saturate(.9) contrast(1.04)!important}
+.panel,.category-toolbar{border-color:rgba(232,201,142,.2)!important}
+button:focus-visible{outline:2px solid var(--v26-gold)!important;outline-offset:3px}
+@media(max-width:560px){
+ .v25-command{padding:17px!important}
+ .v25-command-grid button{min-height:128px!important}
+ .studio-tile{min-height:150px!important;padding:13px!important}
+ .studio-tile .tile-name{font-size:15px!important}
+ .v18-card img{height:112px!important}
+}
+</style>
+
+</head>
 <body>
 <header>
   <div class="topbar"><select id="languageSelector" class="language-select"></select></div>
@@ -689,8 +789,8 @@ body.xmas-mode .v18-home{display:none!important}body.xmas-mode main>*:not(#xmasS
 <section class="hero"><h2 id="welcomeTitle"></h2><p id="welcomeText"></p></section>
 <section class="v18-home" id="v18Home">
  <section class="v25-command" aria-label="Creative Control Center">
- <div class="v25-eyebrow">DIRK ECKERT · CREATIVE EDITION</div>
- <h2>Deine Ideen. Deine Bildwelten.</h2>
+ <div class="v25-eyebrow">DIRK ECKERT · VISUAL EDITION · V26</div>
+ <h2>Dein visuelles Kreativstudio.</h2>
  <p>Ein Studio für alles: Menschen, Kunst, surreale Welten und saisonale Motive. Wähle einen Bereich oder kombiniere mehrere Ideen in einem gemeinsamen Master-Prompt.</p>
  <div class="v25-command-grid">
   <button type="button" onclick="v24Open()"><span>🪨</span><b>Surreale 3D-Welten</b><small>Skulpturen · Miniaturwelten · Lichtobjekte</small></button>

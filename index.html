@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ArtStyle Studio V26 – Visual Edition</title>
+<title>ArtStyle Studio V27 – Signature Atelier</title>
 <style>
 :root{
   --bg:#080a10;--bg2:#101524;--card:#151a28;--card2:#20263a;
@@ -679,102 +679,134 @@ body.xmas-mode .v18-home{display:none!important}body.xmas-mode main>*:not(#xmasS
 #v25DirectorStatus{font-size:10px;color:#b8b1a3;margin-top:10px;line-height:1.4}
 @media(max-width:420px){.v25-director-fields{grid-template-columns:1fr}.v25-mix-picks{grid-template-columns:1fr}.v25-director-actions{flex-direction:column}}
 </style>
-<style id="artstyle-v26-visual-edition">
-/* V26 · VISUAL EDITION — echte fotografische Kategorie-Hintergründe */
+
+<style id="artstyle-v27-signature-atelier">
 :root{
- --v26-gold:#e8c98e;--v26-cream:#f6efe2;--v26-ink:#090b10;
+ --v27-bg:#090a0d;--v27-panel:#14161b;--v27-panel2:#1b1d22;
+ --v27-gold:#d7b77a;--v27-gold2:#f0dfb8;--v27-muted:#b8b2a7;
+ --v27-line:rgba(215,183,122,.24);
 }
-body{background:#080a0e!important;color:var(--v26-cream)}
-body:before{background:radial-gradient(ellipse at 50% 0%,rgba(190,151,91,.12),transparent 48%),linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.35))!important}
+html{scroll-behavior:smooth}
+body{
+ background:
+ radial-gradient(ellipse at 12% 0%,rgba(89,73,48,.18),transparent 34%),
+ radial-gradient(ellipse at 90% 22%,rgba(47,58,68,.22),transparent 36%),
+ #090a0d!important;
+ color:#f4f0e8!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif!important;
+}
+body:before{display:none!important}
 header{
- position:relative;isolation:isolate;overflow:hidden;
+ position:relative;isolation:isolate;overflow:hidden;text-align:left!important;
+ padding:25px 20px 34px!important;
  background:
- linear-gradient(90deg,rgba(5,8,13,.92),rgba(5,8,13,.62) 55%,rgba(5,8,13,.82)),
- url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1800&q=85") center 48%/cover!important;
- border-bottom:1px solid rgba(232,201,142,.35)!important;
- box-shadow:0 16px 48px #0009!important;
- padding:20px 16px 28px!important;
+ linear-gradient(90deg,rgba(7,8,11,.94) 0%,rgba(7,8,11,.76) 48%,rgba(7,8,11,.24) 100%),
+ url("https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=2000&q=88") center 48%/cover!important;
+ border-bottom:1px solid var(--v27-line)!important;box-shadow:0 18px 55px #0009!important;
 }
-header .logo{filter:drop-shadow(0 3px 14px #000);font-size:38px!important}
-header h1{font-family:Georgia,serif!important;letter-spacing:.025em;text-shadow:0 3px 18px #000;font-size:clamp(28px,6vw,42px)!important}
-header .name{color:var(--v26-gold)!important;letter-spacing:.2em;text-transform:uppercase;font-size:12px!important}
-header .subtitle{color:#e1d6c3!important}
-main{max-width:1180px!important}
+header:after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--v27-gold),transparent);opacity:.55}
+header .topbar{max-width:1220px}
+header .logo{font-size:clamp(34px,6vw,54px)!important;margin:24px auto 8px!important;max-width:1220px;text-align:left;filter:drop-shadow(0 3px 14px #000)}
+header h1{max-width:1220px;margin:0 auto!important;text-align:left;font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(34px,7vw,58px)!important;font-weight:500!important;letter-spacing:-.035em!important;text-shadow:0 3px 20px #000}
+header .name{max-width:1220px;margin:12px auto 0!important;text-align:left;color:var(--v27-gold2)!important;font-size:11px!important;letter-spacing:.28em!important;text-transform:uppercase}
+header .subtitle{max-width:1220px;margin:12px auto 0!important;text-align:left;color:#e3ddd2!important;font-size:13px!important;line-height:1.6}
+.language-select{background:rgba(10,11,14,.78)!important;border:1px solid var(--v27-line)!important;color:#f5eee1!important}
+main{max-width:1220px!important;padding:25px 18px 80px!important}
 .hero,.v25-command{
+ position:relative;overflow:hidden;border:1px solid var(--v27-line)!important;border-radius:22px!important;
  background:
- linear-gradient(105deg,rgba(8,10,15,.94),rgba(8,10,15,.72) 58%,rgba(8,10,15,.5)),
- url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85") center/cover!important;
- border:1px solid rgba(232,201,142,.24)!important;
- box-shadow:0 18px 48px #0008!important;
- border-radius:23px!important;
+ linear-gradient(100deg,rgba(12,13,16,.95),rgba(12,13,16,.82) 48%,rgba(12,13,16,.45)),
+ url("https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1600&q=85") center/cover!important;
+ box-shadow:0 18px 50px #0008!important;backdrop-filter:none!important;
 }
-.v25-command{padding:23px!important}
-.v25-eyebrow,.dashboard-kicker,.v18-kicker{color:var(--v26-gold)!important;letter-spacing:.19em!important}
-.v25-command h2,.dashboard-heading h2,.v18-intro h2{font-family:Georgia,serif!important;color:#fff!important;letter-spacing:.015em}
-.v25-command>p{color:#e0d8ca!important}
+.v25-command{padding:27px!important;margin:0 0 28px!important}
+.v25-eyebrow,.v27-feature-copy small,.v18-kicker{color:var(--v27-gold)!important;letter-spacing:.22em!important;font-weight:700}
+.v25-command h2,.v18-intro h2,.dashboard-heading h2{font-family:Georgia,"Times New Roman",serif!important;font-weight:500!important;color:#fff!important;letter-spacing:-.02em}
+.v25-command>p{color:#d0cbc1!important;max-width:700px}
+.v25-command-grid{gap:12px!important}
 .v25-command-grid button{
- position:relative;isolation:isolate;overflow:hidden;min-height:145px!important;
- justify-content:flex-end!important;padding:15px!important;
- border:1px solid rgba(255,255,255,.22)!important;border-radius:17px!important;
- background-color:#17191e!important;background-size:cover!important;background-position:center!important;
- box-shadow:0 9px 26px #0008!important;transition:transform .2s,border-color .2s!important;
+ min-height:158px!important;justify-content:flex-end!important;align-items:flex-start!important;
+ position:relative;isolation:isolate;overflow:hidden;padding:17px!important;
+ border:1px solid rgba(255,255,255,.17)!important;border-radius:16px!important;
+ background-color:#17191d!important;background-size:cover!important;background-position:center!important;
+ box-shadow:0 12px 28px #0008!important;transition:transform .22s ease,border-color .22s ease!important;
 }
-.v25-command-grid button:before{
- content:"";position:absolute;inset:0;z-index:-1;
- background:linear-gradient(0deg,rgba(3,5,9,.94),rgba(3,5,9,.36) 70%,rgba(3,5,9,.12));
-}
-.v25-command-grid button:nth-child(1){background-image:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85")!important}
-.v25-command-grid button:nth-child(2){background-image:url("https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=900&q=85")!important}
-.v25-command-grid button:nth-child(3){background-image:url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=900&q=85")!important}
-.v25-command-grid button:nth-child(4){background-image:url("https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85")!important}
-.v25-command-grid button span,.v25-command-grid button b,.v25-command-grid button small{position:relative;z-index:1;text-shadow:0 2px 8px #000!important}
-.v25-command-grid button b{font-family:Georgia,serif!important;color:#fff!important;font-size:15px!important}
-.v25-command-grid button small{color:#e5dfd4!important;font-size:10px!important}
-.v25-command-grid button:hover{transform:translateY(-3px);border-color:var(--v26-gold)!important}
-.v25-bottom{border-color:rgba(232,201,142,.25)!important}
-.v25-bottom span{color:var(--v26-gold)!important}
-.v25-bottom button{background:linear-gradient(135deg,#f0ddb4,#b58c50)!important;color:#17120b!important}
-.studio-dashboard,.dashboard-heading{color:#f4eee3!important}
-.studio-tiles{gap:14px!important}
-.studio-tile{
- min-height:176px!important;padding:17px!important;justify-content:flex-end!important;
- background-size:cover!important;background-position:center!important;
- border:1px solid rgba(255,255,255,.2)!important;border-radius:18px!important;
- box-shadow:0 12px 30px #0008!important;
-}
-.studio-tile:before{
- background:linear-gradient(0deg,rgba(4,6,10,.96),rgba(4,6,10,.53) 64%,rgba(4,6,10,.08))!important;
-}
-.studio-tile .tile-emoji{font-size:22px!important}
-.studio-tile .tile-name{font-family:Georgia,serif!important;font-size:17px!important;color:#fff!important}
-.studio-tile .tile-desc{color:#e2ddd4!important;font-size:11px!important;line-height:1.4}
-.studio-tile .tile-arrow{color:var(--v26-gold)!important}
-.tile-beauty{background-image:url("https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=85")!important}
-.tile-space{background-image:url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=85")!important}
-.tile-worlds{background-image:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=85")!important}
-.tile-photo{background-image:url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85")!important}
-.tile-broken{background-image:url("https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1000&q=85")!important}
-.tile-africa{background-image:url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85")!important}
-.tile-trains{background-image:url("https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=85")!important}
+.v25-command-grid button:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(5,6,9,.96),rgba(5,6,9,.5) 62%,rgba(5,6,9,.05))}
+.v25-command-grid button:nth-child(1){background-image:url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=85")!important}
+.v25-command-grid button:nth-child(2){background-image:url("https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1000&q=85")!important}
+.v25-command-grid button:nth-child(3){background-image:url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1000&q=85")!important}
+.v25-command-grid button:nth-child(4){background-image:url("https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1000&q=85")!important}
+.v25-command-grid button span{font-size:24px!important}
+.v25-command-grid button b{font:600 16px Georgia,serif!important;color:#fff!important}
+.v25-command-grid button small{font-size:11px!important;color:#e5ded2!important}
+.v25-command-grid button:hover{transform:translateY(-3px);border-color:var(--v27-gold)!important}
+.v25-bottom{border-color:var(--v27-line)!important}
+.v25-bottom span{color:var(--v27-gold)!important}
+.v25-bottom button{background:linear-gradient(135deg,#f0dfb8,#b58f53)!important;color:#17130d!important}
+.v18-intro{margin:34px 0 16px!important}
+.v18-intro h2{font-size:clamp(25px,4vw,34px)!important;margin:7px 0!important}
+.v18-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:15px!important}
 .v18-card{
- border:1px solid rgba(232,201,142,.22)!important;
- box-shadow:0 12px 30px #0008!important;
- background:#111318!important;
+ display:flex!important;flex-direction:column!important;overflow:hidden!important;min-width:0!important;
+ padding:0!important;text-align:left!important;border:1px solid rgba(255,255,255,.12)!important;
+ border-radius:17px!important;background:#15171b!important;color:#f5f0e7!important;
+ box-shadow:0 12px 30px #0007!important;transition:transform .2s,border-color .2s!important;
 }
-.v18-card img{height:150px!important;filter:saturate(.9) contrast(1.05)!important}
-.v18-card-body{background:linear-gradient(145deg,#17191e,#101115)!important}
-.v18-card strong{color:#f0dcb8!important;font-family:Georgia,serif!important}
-.v18-card .v18-arrow{color:var(--v26-gold)!important}
-.card,.visual-option,.film-option{border-color:rgba(232,201,142,.22)!important}
-.card-thumb{filter:saturate(.9) contrast(1.04)!important}
-.panel,.category-toolbar{border-color:rgba(232,201,142,.2)!important}
-button:focus-visible{outline:2px solid var(--v26-gold)!important;outline-offset:3px}
-@media(max-width:560px){
- .v25-command{padding:17px!important}
- .v25-command-grid button{min-height:128px!important}
- .studio-tile{min-height:150px!important;padding:13px!important}
- .studio-tile .tile-name{font-size:15px!important}
- .v18-card img{height:112px!important}
+.v18-card>img,.v18-card>div:first-child{width:100%!important;height:175px!important;object-fit:cover!important;display:block!important;filter:saturate(.88) contrast(1.05)!important}
+.v18-card-body{display:flex!important;flex-direction:column!important;gap:7px!important;flex:1;padding:15px!important;background:linear-gradient(145deg,#191b20,#111216)!important}
+.v18-card-body strong{font:600 17px Georgia,serif!important;color:#f4e7ce!important}
+.v18-card-body small{font-size:11px!important;line-height:1.5!important;color:#bdb8ae!important}
+.v18-arrow{margin-top:auto!important;padding-top:7px!important;color:var(--v27-gold)!important;font-size:11px!important;font-weight:700}
+.v18-card:hover{transform:translateY(-3px);border-color:rgba(215,183,122,.62)!important}
+.v27-artist-feature{
+ grid-column:1/-1;position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:230px;
+ width:100%;overflow:hidden;margin:2px 0 0;padding:0!important;text-align:left;
+ border:1px solid rgba(215,183,122,.38)!important;border-radius:19px!important;
+ background:#16171a!important;color:white!important;box-shadow:0 16px 38px #0008!important;
+}
+.v27-artist-feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .5s}
+.v27-artist-feature:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,8,10,.94),rgba(7,8,10,.64) 48%,rgba(7,8,10,.12))}
+.v27-artist-feature:hover img{transform:scale(1.035)}
+.v27-feature-copy{display:flex;flex-direction:column;align-items:flex-start;gap:9px;padding:24px;max-width:600px}
+.v27-feature-copy strong{font:500 clamp(23px,5vw,34px)/1.12 Georgia,serif;color:#fff}
+.v27-feature-copy em{font-style:normal;color:#e2d9c9;font-size:12px}
+.v27-feature-copy b{font-size:11px;color:var(--v27-gold2);margin-top:5px}
+.v18-quick{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.v18-quick button,.v18-topnav button{background:#1b1d21!important;border:1px solid var(--v27-line)!important;color:#f0e7d7!important;border-radius:10px!important}
+.v18-topnav{background:rgba(13,14,17,.94)!important;border-bottom:1px solid var(--v27-line)!important;backdrop-filter:blur(14px)}
+.v18-topnav strong{font-family:Georgia,serif!important;color:#f2e6d0!important}
+#categoriesContainer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+#categoriesContainer .category-card,#categoriesContainer button{
+ border:1px solid rgba(215,183,122,.2)!important;border-radius:13px!important;
+ background:linear-gradient(145deg,#1b1d22,#121317)!important;color:#f1ece2!important;
+}
+#selectionArea,.panel,.morning-panel,.v22-panel,.v25-director,.art-director-lab{
+ background:linear-gradient(145deg,#191b20,#111317)!important;border:1px solid var(--v27-line)!important;
+ border-radius:18px!important;box-shadow:0 14px 36px #0006!important;
+}
+#selectionTitle,.panel h2,.v25-director h3,.art-director-lab h2{font-family:Georgia,serif!important;color:#f3e5c9!important}
+input,select,textarea{background:#0d0f13!important;color:#f5efe5!important;border:1px solid rgba(215,183,122,.28)!important;border-radius:10px!important}
+button.primary,.primary{background:linear-gradient(135deg,#e9d4a9,#b58d50)!important;color:#17130c!important;border:0!important}
+button.secondary,.secondary{background:#26282c!important;color:#f0e7d7!important;border:1px solid var(--v27-line)!important}
+.v25-director{background:linear-gradient(145deg,#1b1d20,#111317)!important}
+.v25-director-head h3{font-size:23px!important}
+.v25-director label{color:#ded1b6!important}
+.v25-director textarea,.v25-director select{background:#0e1014!important;border-color:rgba(215,183,122,.3)!important}
+footer{color:#9e998f!important}
+@media(max-width:760px){.v18-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.v18-card>img,.v18-card>div:first-child{height:142px!important}}
+@media(max-width:430px){
+ header{padding:18px 15px 25px!important}
+ header .logo{margin-top:20px!important}
+ main{padding:18px 13px 60px!important}
+ .v25-command{padding:18px!important}
+ .v25-command-grid button{min-height:132px!important;padding:13px!important}
+ .v25-command-grid button b{font-size:14px!important}
+ .v18-grid{gap:10px!important}
+ .v18-card>img,.v18-card>div:first-child{height:112px!important}
+ .v18-card-body{padding:11px!important}
+ .v18-card-body strong{font-size:14px!important}
+ .v18-card-body small{font-size:10px!important}
+ .v27-artist-feature{min-height:190px}
+ .v27-feature-copy{padding:17px}
 }
 </style>
 
@@ -789,8 +821,8 @@ button:focus-visible{outline:2px solid var(--v26-gold)!important;outline-offset:
 <section class="hero"><h2 id="welcomeTitle"></h2><p id="welcomeText"></p></section>
 <section class="v18-home" id="v18Home">
  <section class="v25-command" aria-label="Creative Control Center">
- <div class="v25-eyebrow">DIRK ECKERT · VISUAL EDITION · V26</div>
- <h2>Dein visuelles Kreativstudio.</h2>
+ <div class="v25-eyebrow">DIRK ECKERT · SIGNATURE ATELIER · V27</div>
+ <h2>Ein Studio für außergewöhnliche Bildwelten.</h2>
  <p>Ein Studio für alles: Menschen, Kunst, surreale Welten und saisonale Motive. Wähle einen Bereich oder kombiniere mehrere Ideen in einem gemeinsamen Master-Prompt.</p>
  <div class="v25-command-grid">
   <button type="button" onclick="v24Open()"><span>🪨</span><b>Surreale 3D-Welten</b><small>Skulpturen · Miniaturwelten · Lichtobjekte</small></button>
@@ -2069,7 +2101,7 @@ ruschaArt:["Ästhetik der amerikanischen Pop-Art und Konzeptkunst mit klarer Typ
 daliArt:["Surrealistische Traumwelten, schmelzende Formen, präzise gemalte rätselhafte Symbole – inspiriert von Salvador Dalí","Surreal dreamscapes, melting forms and precisely rendered enigmatic symbols – inspired by Salvador Dalí","Mundos oníricos surrealistas, formas derretidas y símbolos enigmáticos – inspirado en Salvador Dalí","Univers oniriques surréalistes, formes fondues et symboles énigmatiques – inspiré de Salvador Dalí","عوالم سريالية حالمة وأشكال ذائبة ورموز غامضة"],
 vanGoghArt:["Ausdrucksstarke Wirbelbewegungen, leuchtende Farben und dynamische Pinselstriche – inspiriert von Vincent van Gogh","Expressive swirling movement, vivid colors and dynamic brushwork – inspired by Vincent van Gogh","Movimiento arremolinado, colores vivos y pinceladas dinámicas – inspirado en Vincent van Gogh","Mouvements tourbillonnants, couleurs vives et coups de pinceau dynamiques – inspiré de Vincent van Gogh","حركة دوامية وألوان زاهية وضربات فرشاة قوية"],
 monetArt:["Impressionistische Lichtstimmung, weiche Farbübergänge und flirrende Naturreflexe – inspiriert von Claude Monet","Impressionist light, soft color transitions and shimmering reflections in nature – inspired by Claude Monet","Luz impresionista, transiciones suaves y reflejos brillantes de la naturaleza – inspirado en Claude Monet","Lumière impressionniste, transitions douces et reflets chatoyants de la nature – inspiré de Claude Monet","ضوء انطباعي وانتقالات لونية ناعمة وانعكاسات طبيعية متلألئة"],
-picassoArt:["Kubistische Perspektiven, geometrische Formen und mutige Farbflächen – inspiriert von Pablo Picasso","Cubist perspectives, geometric forms and bold blocks of color – inspired by Pablo Picasso","Perspectivas cubistas, formas geométricas y bloques de color audaces – inspirado en Pablo Picasso","Perspectives cubistes, formes géométriques et aplats de couleurs audacieux – inspiré de Pablo Picasso","منظورات تكعيبية وأشكال هندسية ومساحات لونية جريئة"],
+picassoArt:["Kubistische Bildsprache mit fragmentierten Perspektiven, simultanen Ansichten, kantigen geometrischen Formen, mutigen Primärfarben und spannungsreicher Flächenkomposition – inspiriert von Pablo Picasso","Cubist perspectives, geometric forms and bold blocks of color – inspired by Pablo Picasso","Perspectivas cubistas, formas geométricas y bloques de color audaces – inspirado en Pablo Picasso","Perspectives cubistes, formes géométriques et aplats de couleurs audacieux – inspiré de Pablo Picasso","منظورات تكعيبية وأشكال هندسية ومساحات لونية جريئة"],
 leonardoArt:["Renaissance-Komposition, feine sfumato-Übergänge und ausgewogene klassische Proportionen – inspiriert von Leonardo da Vinci","Renaissance composition, delicate sfumato transitions and balanced classical proportions – inspired by Leonardo da Vinci","Composición renacentista, transiciones sfumato y proporciones clásicas equilibradas – inspirado en Leonardo da Vinci","Composition Renaissance, transitions sfumato délicates et proportions classiques équilibrées – inspiré de Léonard de Vinci","تكوين عصر النهضة وانتقالات سفوماتو دقيقة ونسب كلاسيكية متوازنة"],
 michelangeloArt:["Monumentale Figuren, kraftvolle Anatomie und dramatische Fresko-Anmutung – inspiriert von Michelangelo","Monumental figures, powerful anatomy and dramatic fresco-like grandeur – inspired by Michelangelo","Figuras monumentales, anatomía poderosa y grandeza de fresco dramático – inspirado en Miguel Ángel","Figures monumentales, anatomie puissante et grandeur de fresque dramatique – inspiré de Michel-Ange","شخصيات ضخمة وتشريح قوي وعظمة جداريات درامية"],
 rembrandtArt:["Meisterhaftes Hell-Dunkel, warmes Goldbraun und psychologische Porträttiefe – inspiriert von Rembrandt","Masterful chiaroscuro, warm golden browns and psychologically rich portraiture – inspired by Rembrandt","Claroscuro magistral, marrones dorados cálidos y retratos de gran profundidad – inspirado en Rembrandt","Clair-obscur magistral, bruns dorés chaleureux et portraits psychologiquement profonds – inspiré de Rembrandt","تباين ضوئي بارع وبني ذهبي دافئ وبورتريهات عميقة"],
@@ -3899,7 +3931,13 @@ window.addEventListener("load", function(){
  window.v19OpenGroup=function(id,title){document.body.classList.remove('v19-prompt','v19-generator','v20-morning','v23-night');document.body.classList.add('v19-browse');document.getElementById('v18CurrentTitle').textContent=title;const search=document.getElementById('categorySearch');if(search)search.value='';setCategoryGroup(id);document.getElementById('categoryTitle').textContent=title;const a=document.getElementById('selectionArea');if(a)a.style.display='none';window.scrollTo({top:0,behavior:'smooth'});};
  window.v19OpenPrompt=function(){document.body.classList.remove('v19-browse','v19-generator','v20-morning','v23-night');document.body.classList.add('v19-prompt');document.getElementById('v18CurrentTitle').textContent='Master-Prompt';window.scrollTo({top:0,behavior:'smooth'});};
  window.v19OpenGenerator=function(){document.body.classList.remove('v19-browse','v19-prompt','v20-morning','v23-night');document.body.classList.add('v19-generator');document.getElementById('v18CurrentTitle').textContent='Zufallsidee';const p=document.getElementById('directorPanel');if(p){p.style.display='block';p.scrollIntoView({behavior:'smooth'});}};
- function renderHome(){const grid=document.getElementById('v18CategoryGrid');if(!grid)return;grid.innerHTML='';groups.forEach(g=>{const ids=CATEGORY_GROUPS[g.id]||[];const first=ids.map(id=>CATEGORIES.find(c=>c[0]===id)).find(Boolean);const image=first?getPreviewImageUrl(first[0],'',g.title):'';const b=document.createElement('button');b.type='button';b.className='v18-card';b.innerHTML='<img loading="lazy" alt="'+g.title+' Vorschau" src="'+String(image).replace(/"/g,'&quot;')+'"><span class="v18-card-body"><strong>'+g.icon+' '+g.title+'</strong><small>'+g.desc+'</small><span class="v18-arrow">Öffnen →</span></span>';b.addEventListener('click',()=>v19OpenGroup(g.id,g.title));grid.appendChild(b);});const morning=document.createElement('button');morning.type='button';morning.className='v18-card morning-card';morning.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#49351c,#bd8740)">☀️☕</div><span class="v18-card-body"><strong>Guten Morgen Studio</strong><small>Lustig, herzlich, romantisch oder inspirierend</small><span class="v18-arrow">Morgengruß gestalten →</span></span>';morning.addEventListener('click',v20OpenMorning);grid.appendChild(morning);const night=document.createElement('button');night.type='button';night.className='v18-card night-card';night.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#17152b,#66578b)">🌙✨</div><span class="v18-card-body"><strong>Gute Nacht Studio</strong><small>Lustig, romantisch, ruhig oder inspirierend</small><span class="v18-arrow">Gute-Nacht-Gruß gestalten →</span></span>';night.addEventListener('click',v23OpenNight);grid.appendChild(night);const signature=document.createElement('button');signature.type='button';signature.className='v18-card v23-signature-home';signature.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#332719,#a8874f)">🪄</div><span class="v18-card-body"><strong>Surreale 3D-Welten</strong><small>Sechs exklusive Originalmotive mit eigenen Master-Prompts</small><span class="v18-arrow">Signature Collection öffnen →</span></span>';signature.addEventListener('click',v23WorldOpen);grid.appendChild(signature);const abstract=document.createElement('button');abstract.type='button';abstract.className='v18-card v23-abstract-home';abstract.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#172b3b,#bd7b38)">🎨✨</div><span class="v18-card-body"><strong>Abstract Art & Mixed Media</strong><small>Zehn Originalmotive: Glitch Art, Lichtkunst, Spachteltechnik und abstrakte Welten</small><span class="v18-arrow">Eigene Kunstsammlung öffnen →</span></span>';abstract.addEventListener('click',v23AbstractOpen);grid.appendChild(abstract);}
+ function renderHome(){const grid=document.getElementById('v18CategoryGrid');if(!grid)return;grid.innerHTML='';groups.forEach(g=>{const ids=CATEGORY_GROUPS[g.id]||[];const first=ids.map(id=>CATEGORIES.find(c=>c[0]===id)).find(Boolean);const image=first?getPreviewImageUrl(first[0],'',g.title):'';const b=document.createElement('button');b.type='button';b.className='v18-card';b.innerHTML='<img loading="lazy" alt="'+g.title+' Vorschau" src="'+String(image).replace(/"/g,'&quot;')+'"><span class="v18-card-body"><strong>'+g.icon+' '+g.title+'</strong><small>'+g.desc+'</small><span class="v18-arrow">Öffnen →</span></span>';b.addEventListener('click',()=>v19OpenGroup(g.id,g.title));grid.appendChild(b);});
+ const artistFeature=document.createElement('button');
+ artistFeature.type='button';artistFeature.className='v27-artist-feature';
+ artistFeature.innerHTML='<img loading="lazy" alt="Kubistische Kunstwelt" src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1100&q=85"><span class="v27-feature-copy"><small>ARTIST SPOTLIGHT</small><strong>Picasso & die Meister der Moderne</strong><em>Kubismus · Farbe · Form · große Künstler</em><b>Künstlergalerie öffnen →</b></span>';
+ artistFeature.addEventListener('click',()=>v19OpenGroup('artistStep','Maler & Kunst'));
+ grid.appendChild(artistFeature);
+ const morning=document.createElement('button');morning.type='button';morning.className='v18-card morning-card';morning.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#49351c,#bd8740)">☀️☕</div><span class="v18-card-body"><strong>Guten Morgen Studio</strong><small>Lustig, herzlich, romantisch oder inspirierend</small><span class="v18-arrow">Morgengruß gestalten →</span></span>';morning.addEventListener('click',v20OpenMorning);grid.appendChild(morning);const night=document.createElement('button');night.type='button';night.className='v18-card night-card';night.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#17152b,#66578b)">🌙✨</div><span class="v18-card-body"><strong>Gute Nacht Studio</strong><small>Lustig, romantisch, ruhig oder inspirierend</small><span class="v18-arrow">Gute-Nacht-Gruß gestalten →</span></span>';night.addEventListener('click',v23OpenNight);grid.appendChild(night);const signature=document.createElement('button');signature.type='button';signature.className='v18-card v23-signature-home';signature.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#332719,#a8874f)">🪄</div><span class="v18-card-body"><strong>Surreale 3D-Welten</strong><small>Sechs exklusive Originalmotive mit eigenen Master-Prompts</small><span class="v18-arrow">Signature Collection öffnen →</span></span>';signature.addEventListener('click',v23WorldOpen);grid.appendChild(signature);const abstract=document.createElement('button');abstract.type='button';abstract.className='v18-card v23-abstract-home';abstract.innerHTML='<div style="height:105px;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#172b3b,#bd7b38)">🎨✨</div><span class="v18-card-body"><strong>Abstract Art & Mixed Media</strong><small>Zehn Originalmotive: Glitch Art, Lichtkunst, Spachteltechnik und abstrakte Welten</small><span class="v18-arrow">Eigene Kunstsammlung öffnen →</span></span>';abstract.addEventListener('click',v23AbstractOpen);grid.appendChild(abstract);}
  document.addEventListener('DOMContentLoaded',function(){document.body.classList.add('v19-clean');['referencePreview','negativePrompt','promptOutput','savedPrompts','signatureText'].forEach(id=>{const el=document.getElementById(id);if(el){const sec=el.closest('section');if(sec)sec.classList.add('clean-prompt-section');}});renderHome();const title=document.getElementById('categoryTitle');if(title)title.textContent='Kategorien';});
 })();
 </script>

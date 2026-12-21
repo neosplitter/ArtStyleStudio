@@ -812,6 +812,7 @@ footer{color:#9e998f!important}
 
 <meta name="theme-color" content="#0b0d12">
 
+<style id="artstyle-v27-1-mobile-polish">
 /* V27.1 – mobile polish and accessible touch targets */
 .v25-command-grid button,.v18-card,.v18-quick button,.v18-topnav button,.button-grid button{min-height:44px;}
 .v25-command-grid button{overflow-wrap:anywhere;}
@@ -841,6 +842,62 @@ footer{color:#9e998f!important}
   body.v19-prompt .button-grid{grid-template-columns:1fr;}
 }
 
+/* Prevent mobile horizontal overflow and clipped cards. */
+html,body{width:100%;max-width:100%;overflow-x:hidden;}
+body,main,header,section,.v18-grid,.v18-card,.v25-command,.v25-command-grid{min-width:0;max-width:100%;}
+.v18-grid>*{min-width:0;}
+.v18-card,.v18-card-body,.v18-card strong,.v18-card small{overflow-wrap:anywhere;}
+img,video,canvas,iframe{max-width:100%;}
+</style>
+
+<style id="atelier-tabbed-dashboard">
+/* V27.2 – klare, schrittweise Studio-Navigation */
+.v18-home{max-width:900px!important;width:100%;margin:12px auto 34px!important;padding:0 16px 24px!important}
+.v18-home>.v25-command,.v18-home>.v18-intro,.v18-home>#v18CategoryGrid,
+.v18-home>button.v18-card,.v18-home>.v18-quick{display:none!important}
+.atelier-hub{width:100%;max-width:820px;margin:0 auto;color:#f5f0e5}
+.atelier-welcome{padding:22px 22px 18px;border:1px solid rgba(211,181,125,.28);border-radius:20px 20px 0 0;background:linear-gradient(135deg,rgba(31,28,23,.96),rgba(12,15,20,.98));}
+.atelier-eyebrow{font-size:10px;letter-spacing:.24em;font-weight:800;color:#d8bd87}
+.atelier-welcome h2{font:500 clamp(26px,5vw,36px)/1.12 Georgia,serif;margin:10px 0 8px;color:#f6ead0}
+.atelier-welcome p{margin:0;color:#b9b7b2;font-size:14px;line-height:1.55;max-width:54ch}
+.atelier-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:10px;background:#0d1118;border:1px solid rgba(211,181,125,.2);border-top:0;border-bottom:0}
+.atelier-tab{min-width:0;min-height:48px;border:1px solid #343943!important;border-radius:12px!important;background:#171c24!important;color:#c6c6c2!important;font-size:13px!important;font-weight:700!important;padding:9px 5px!important;white-space:normal;line-height:1.2}
+.atelier-tab.is-active{background:linear-gradient(145deg,#49371f,#211d18)!important;border-color:#b9955d!important;color:#f7e5c1!important;box-shadow:inset 0 0 0 1px rgba(220,184,121,.15)}
+.atelier-tab-panel{padding:20px;background:linear-gradient(160deg,#11151c,#0b0e13);border:1px solid rgba(211,181,125,.2);border-radius:0 0 20px 20px;min-height:330px}
+.atelier-tab-panel[hidden]{display:none!important}
+.atelier-panel-heading{margin-bottom:17px}
+.atelier-panel-heading>span{font-size:10px;letter-spacing:.2em;color:#c5a36d;font-weight:800}
+.atelier-panel-heading h3{font:500 clamp(21px,4vw,27px)/1.2 Georgia,serif;color:#f1e5d0;margin:7px 0}
+.atelier-panel-heading p{font-size:13px;line-height:1.5;color:#aeb3bd;margin:0;max-width:62ch}
+.atelier-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.atelier-card{display:flex!important;flex-direction:column!important;align-items:flex-start!important;text-align:left!important;min-width:0;min-height:155px;padding:16px!important;border:1px solid #353b45!important;border-radius:15px!important;background:linear-gradient(145deg,#1b2029,#11151c)!important;color:#f4efe5!important;box-shadow:0 8px 20px rgba(0,0,0,.16);transition:border-color .18s ease,transform .18s ease,background .18s ease}
+.atelier-card:active{transform:scale(.985)}
+.atelier-card:focus-visible,.atelier-tab:focus-visible{outline:2px solid #e1c18b!important;outline-offset:3px}
+.atelier-card-icon{font-size:23px;margin-bottom:12px}
+.atelier-card-title{font:600 17px/1.25 Georgia,serif;color:#f4e5c8;margin-bottom:7px}
+.atelier-card-desc{font-size:12px;line-height:1.45;color:#aeb4bf}
+.atelier-card-action{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:auto;padding-top:16px;color:#d4b77f;font-size:11px;font-weight:800;letter-spacing:.04em}
+.atelier-card-action b{font-size:17px}
+.atelier-card-gold{border-color:rgba(195,153,87,.48)!important;background:linear-gradient(145deg,#282219,#14161b)!important}
+.atelier-card-blue{border-color:rgba(91,161,178,.45)!important;background:linear-gradient(145deg,#17252b,#12171d)!important}
+.atelier-prompt-grid .atelier-card{min-height:180px}
+.atelier-footer-note{display:flex;align-items:center;gap:8px;padding:14px 5px 0;color:#888f9a;font-size:11px}
+.atelier-status-dot{width:7px;height:7px;border-radius:50%;background:#c9a76e;box-shadow:0 0 10px rgba(201,167,110,.45)}
+@media(max-width:520px){
+ .v18-home{padding-left:10px!important;padding-right:10px!important}
+ .atelier-welcome{padding:19px 17px 16px}
+ .atelier-tabs{gap:5px;padding:8px 7px}
+ .atelier-tab{font-size:11px!important;min-height:48px;padding:7px 3px!important}
+ .atelier-tab-panel{padding:16px 13px;min-height:300px}
+ .atelier-card-grid{grid-template-columns:1fr;gap:9px}
+ .atelier-card{min-height:125px;padding:14px!important}
+ .atelier-card-icon{margin-bottom:8px}
+ .atelier-card-action{padding-top:12px}
+ .atelier-prompt-grid .atelier-card{min-height:140px}
+}
+@media(min-width:700px){.atelier-card{min-height:170px}.atelier-card:hover{border-color:#b9955d!important;background:linear-gradient(145deg,#242a34,#151a22)!important}}
+</style>
+
 </head>
 <body>
 <header>
@@ -851,6 +908,58 @@ footer{color:#9e998f!important}
 <main>
 <section class="hero"><h2 id="welcomeTitle"></h2><p id="welcomeText"></p></section>
 <section class="v18-home" id="v18Home">
+<section class="atelier-hub" aria-label="ArtStyle Studio Navigation">
+  <div class="atelier-welcome">
+    <div class="atelier-eyebrow">DIRK ECKERT · SIGNATURE ATELIER</div>
+    <h2>Dein kreatives Studio.</h2>
+    <p>Wähle einen Bereich. Die Werkzeuge öffnen sich erst, wenn du sie brauchst.</p>
+  </div>
+  <div class="atelier-tabs" role="tablist" aria-label="Studio-Bereiche">
+    <button type="button" class="atelier-tab is-active" role="tab" aria-selected="true" aria-controls="atelier-tab-design" id="atelier-tab-btn-design" data-atelier-tab="design">🎨 Gestalten</button>
+    <button type="button" class="atelier-tab" role="tab" aria-selected="false" aria-controls="atelier-tab-art" id="atelier-tab-btn-art" data-atelier-tab="art">✨ Kunstwelten</button>
+    <button type="button" class="atelier-tab" role="tab" aria-selected="false" aria-controls="atelier-tab-extras" id="atelier-tab-btn-extras" data-atelier-tab="extras">🌙 Extras</button>
+    <button type="button" class="atelier-tab" role="tab" aria-selected="false" aria-controls="atelier-tab-prompts" id="atelier-tab-btn-prompts" data-atelier-tab="prompts">✍️ Prompts</button>
+  </div>
+
+  <div class="atelier-tab-panel" role="tabpanel" id="atelier-tab-design" aria-labelledby="atelier-tab-btn-design">
+    <div class="atelier-panel-heading"><span>01 / GRUNDBEREICHE</span><h3>Was möchtest du gestalten?</h3><p>Wähle zuerst das Thema. Danach erscheinen die passenden Auswahlmöglichkeiten.</p></div>
+    <div class="atelier-card-grid">
+      <button type="button" class="atelier-card" onclick="v19OpenGroup('personStep','Personen & Fashion')"><span class="atelier-card-icon">👤</span><span class="atelier-card-title">Personen & Fashion</span><span class="atelier-card-desc">Porträts, Frisuren, Kleidung und Posen</span><span class="atelier-card-action">Bereich öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card" onclick="v19OpenGroup('artistStep','Maler & Kunst')"><span class="atelier-card-icon">🖼️</span><span class="atelier-card-title">Maler & Kunst</span><span class="atelier-card-desc">Künstler, Epochen und klassische Malerei</span><span class="atelier-card-action">Bereich öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card" onclick="v19OpenGroup('artCreative','Abstrakt & Surreal')"><span class="atelier-card-icon">🌀</span><span class="atelier-card-title">Abstrakt & Surreal</span><span class="atelier-card-desc">Mixed Media, Traumwelten und 3D-Kunst</span><span class="atelier-card-action">Bereich öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card" onclick="v19OpenGroup('worldPhoto','Welten & Fotografie')"><span class="atelier-card-icon">🌍</span><span class="atelier-card-title">Welten & Fotografie</span><span class="atelier-card-desc">Landschaften, Architektur, Film und Kamera</span><span class="atelier-card-action">Bereich öffnen <b>→</b></span></button>
+    </div>
+  </div>
+
+  <div class="atelier-tab-panel" role="tabpanel" id="atelier-tab-art" aria-labelledby="atelier-tab-btn-art" hidden>
+    <div class="atelier-panel-heading"><span>02 / SIGNATURE COLLECTION</span><h3>Außergewöhnliche Bildwelten.</h3><p>Eigenständige Ateliers mit fertigen Motiven und passenden Master-Prompts.</p></div>
+    <div class="atelier-card-grid">
+      <button type="button" class="atelier-card atelier-card-gold" onclick="v24Open()"><span class="atelier-card-icon">🪨</span><span class="atelier-card-title">Surreale 3D-Welten</span><span class="atelier-card-desc">Skulpturen, Miniaturwelten und gebrochene Realität</span><span class="atelier-card-action">Atelier öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card atelier-card-blue" onclick="v23AbstractOpen()"><span class="atelier-card-icon">🌀</span><span class="atelier-card-title">Abstract & Mixed Media</span><span class="atelier-card-desc">Glitch Art, Spachtelkunst und Lichtobjekte</span><span class="atelier-card-action">Atelier öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card atelier-card-gold" onclick="v23WorldOpen()"><span class="atelier-card-icon">✨</span><span class="atelier-card-title">Signature Collection</span><span class="atelier-card-desc">Poetische Traumwelten und Originalvorlagen</span><span class="atelier-card-action">Sammlung öffnen <b>→</b></span></button>
+    </div>
+  </div>
+
+  <div class="atelier-tab-panel" role="tabpanel" id="atelier-tab-extras" aria-labelledby="atelier-tab-btn-extras" hidden>
+    <div class="atelier-panel-heading"><span>03 / BESONDERE MOMENTE</span><h3>Geschichten und Grüße.</h3><p>Für saisonale Motive, persönliche Grüße und visuelles Storytelling.</p></div>
+    <div class="atelier-card-grid">
+      <button type="button" class="atelier-card" onclick="v22OpenStory()"><span class="atelier-card-icon">🎬</span><span class="atelier-card-title">Storytelling Studio</span><span class="atelier-card-desc">Eine zusammenhängende Geschichte in Filmszenen</span><span class="atelier-card-action">Geschichte entwickeln <b>→</b></span></button>
+      <button type="button" class="atelier-card" onclick="xmasOpen()"><span class="atelier-card-icon">🎄</span><span class="atelier-card-title">Weihnachts-Atelier</span><span class="atelier-card-desc">Festliche Bildideen und eigene Vorlagen</span><span class="atelier-card-action">Atelier öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card" onclick="v20OpenMorning()"><span class="atelier-card-icon">☀️</span><span class="atelier-card-title">Guten Morgen Studio</span><span class="atelier-card-desc">Persönliche Morgengrüße gestalten</span><span class="atelier-card-action">Studio öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card" onclick="v23OpenNight()"><span class="atelier-card-icon">🌙</span><span class="atelier-card-title">Gute Nacht Studio</span><span class="atelier-card-desc">Stimmungsvolle Abend- und Nachtgrüße</span><span class="atelier-card-action">Studio öffnen <b>→</b></span></button>
+    </div>
+  </div>
+
+  <div class="atelier-tab-panel" role="tabpanel" id="atelier-tab-prompts" aria-labelledby="atelier-tab-btn-prompts" hidden>
+    <div class="atelier-panel-heading"><span>04 / PROMPT-WERKSTATT</span><h3>Von der Idee zum fertigen Prompt.</h3><p>Erstelle einen Prompt selbst oder lass dir eine neue Bildidee zusammenstellen.</p></div>
+    <div class="atelier-card-grid atelier-prompt-grid">
+      <button type="button" class="atelier-card atelier-card-gold" onclick="v19OpenPrompt()"><span class="atelier-card-icon">✍️</span><span class="atelier-card-title">Master-Prompt</span><span class="atelier-card-desc">Deine Auswahl kombinieren und als vollständigen Prompt ausgeben</span><span class="atelier-card-action">Prompt öffnen <b>→</b></span></button>
+      <button type="button" class="atelier-card atelier-card-blue" onclick="v19OpenGenerator()"><span class="atelier-card-icon">🎲</span><span class="atelier-card-title">Zufallsgenerator</span><span class="atelier-card-desc">Überraschende Kombinationen und neue Bildideen entdecken</span><span class="atelier-card-action">Idee generieren <b>→</b></span></button>
+    </div>
+  </div>
+  <div class="atelier-footer-note"><span class="atelier-status-dot"></span> Ein Bereich nach dem anderen – deine Auswahl bleibt übersichtlich.</div>
+</section>
+
  <section class="v25-command" aria-label="Creative Control Center">
  <div class="v25-eyebrow">DIRK ECKERT · SIGNATURE ATELIER · V27</div>
  <h2>Ein Studio für außergewöhnliche Bildwelten.</h2>
@@ -4272,6 +4381,42 @@ window.v25Clear=function(){
  const s=document.getElementById("v25DirectorStatus");if(s)s.textContent="Regisseur-Auswahl und Creative-Director-Zusatz wurden geleert.";
  if(typeof updateCharCount==="function")updateCharCount();
 };
-</script></body>
+</script>
+<script id="atelier-tabbed-dashboard-js">
+(function(){
+  function setAtelierTab(name, focus){
+    const tabs=[...document.querySelectorAll('[data-atelier-tab]')];
+    const panels=[...document.querySelectorAll('.atelier-tab-panel')];
+    if(!tabs.some(t=>t.dataset.atelierTab===name)) name='design';
+    tabs.forEach(tab=>{
+      const active=tab.dataset.atelierTab===name;
+      tab.classList.toggle('is-active',active);
+      tab.setAttribute('aria-selected',active?'true':'false');
+      tab.tabIndex=active?0:-1;
+    });
+    panels.forEach(panel=>panel.hidden=panel.id!=='atelier-tab-'+name);
+    if(focus){const active=tabs.find(t=>t.dataset.atelierTab===name);active?.focus();}
+  }
+  document.addEventListener('click',function(ev){
+    const tab=ev.target.closest('[data-atelier-tab]');
+    if(tab){setAtelierTab(tab.dataset.atelierTab,false);}
+  });
+  document.addEventListener('keydown',function(ev){
+    const tab=ev.target.closest('[data-atelier-tab]');
+    if(!tab||!['ArrowLeft','ArrowRight','Home','End'].includes(ev.key))return;
+    ev.preventDefault();
+    const tabs=[...document.querySelectorAll('[data-atelier-tab]')];
+    let i=tabs.indexOf(tab);
+    if(ev.key==='ArrowRight')i=(i+1)%tabs.length;
+    else if(ev.key==='ArrowLeft')i=(i-1+tabs.length)%tabs.length;
+    else if(ev.key==='Home')i=0;
+    else if(ev.key==='End')i=tabs.length-1;
+    setAtelierTab(tabs[i].dataset.atelierTab,true);
+  });
+  setAtelierTab('design',false);
+})();
+</script>
+
+</body>
 </html>
 

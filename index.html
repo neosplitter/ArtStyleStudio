@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ArtStyle Studio V27.1 – Signature Atelier</title>
+<title>ArtStyle Studio V28 – Visual Signature Studio</title>
 <style>
 :root{
   --bg:#080a10;--bg2:#101524;--card:#151a28;--card2:#20263a;
@@ -511,6 +511,7 @@ body.v18-clean footer{display:none}
 /* V19: kurze Startseite und getrennte Ansichtsseiten */
 body.v19-clean{background:#0b0d12}
 body.v19-clean main{max-width:760px;padding:12px 14px 64px}
+body.v19-clean .v25-command,body.v19-clean .v18-intro,body.v19-clean #v18CategoryGrid,body.v19-clean .v18-quick,body.v19-clean .v18-home>.v18-card{display:none!important}
 body.v19-clean header{padding:16px 12px 10px}
 body.v19-clean header .logo{font-size:25px;margin:2px 0}
 body.v19-clean header h1{font-size:23px}
@@ -1113,6 +1114,75 @@ img,video,canvas,iframe{max-width:100%;}
  </div>
  <div class="composer-result" id="composerResult" aria-live="polite"></div>
 </section>
+
+<section class="panel background-gallery-panel clean-prompt-section" id="backgroundGallery">
+ <div class="background-gallery-heading">
+  <div><span class="background-kicker">VISUAL SIGNATURE LIBRARY</span>
+   <h2>🌍 Premium-Hintergrundgalerie</h2>
+   <p class="hint">Wähle ein echtes Hintergrundmotiv. Die passende Szenenbeschreibung wird automatisch in deinen Master-Prompt übernommen.</p>
+  </div>
+  <button type="button" class="secondary background-clear" onclick="clearStudioBackground()">Auswahl lösen</button>
+ </div>
+ <div class="background-filter" role="group" aria-label="Hintergrund-Kategorien">
+  <button type="button" class="background-filter-btn active" data-bg-filter="all">Alle</button>
+  <button type="button" class="background-filter-btn" data-bg-filter="asia">Asien</button>
+  <button type="button" class="background-filter-btn" data-bg-filter="nature">Natur</button>
+  <button type="button" class="background-filter-btn" data-bg-filter="city">Architektur</button>
+  <button type="button" class="background-filter-btn" data-bg-filter="dream">Traumwelten</button>
+ </div>
+ <div class="background-grid" id="backgroundGrid">
+  <button type="button" class="background-card" data-bg-category="asia" onclick="selectStudioBackground(0)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Traditionelle japanische Gasse bei warmem Abendlicht">
+   <span class="background-card-copy"><strong>Japan – stille Gassen</strong><small>Traditionelle Architektur · warmes Abendlicht</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="asia" onclick="selectStudioBackground(1)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=85" alt="Japanische Pagode und Landschaft">
+   <span class="background-card-copy"><strong>Japan – Pagode & Natur</strong><small>Pagode · Berge · atmosphärische Tiefe</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="nature" onclick="selectStudioBackground(2)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Bergsee mit Spiegelung">
+   <span class="background-card-copy"><strong>Alpiner Bergsee</strong><small>Spiegelungen · Berge · klares Licht</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="nature" onclick="selectStudioBackground(3)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Weite natürliche Landschaft">
+   <span class="background-card-copy"><strong>Weite Landschaft</strong><small>Natürliche Farben · räumliche Tiefe</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="city" onclick="selectStudioBackground(4)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=85" alt="Moderne Architektur mit klaren Linien">
+   <span class="background-card-copy"><strong>Moderne Architektur</strong><small>Klare Linien · hochwertige Kulisse</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="city" onclick="selectStudioBackground(5)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Monumentale Architektur">
+   <span class="background-card-copy"><strong>Monumentale Baukunst</strong><small>Geometrie · Perspektive · Eleganz</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="nature" onclick="selectStudioBackground(6)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85" alt="Dramatische Meereswellen">
+   <span class="background-card-copy"><strong>Ozean & Wellen</strong><small>Bewegung · Gischt · dramatische Weite</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="dream" onclick="selectStudioBackground(7)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85" alt="Sternenhimmel über Berggipfeln">
+   <span class="background-card-copy"><strong>Kosmische Bergwelt</strong><small>Sternenhimmel · majestätische Silhouette</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="dream" onclick="selectStudioBackground(8)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="Leuchtender Nachthimmel">
+   <span class="background-card-copy"><strong>Magische Nacht</strong><small>Leuchtender Himmel · geheimnisvolle Stimmung</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="nature" onclick="selectStudioBackground(9)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85" alt="Cineastische Berglandschaft">
+   <span class="background-card-copy"><strong>Monumentale Berge</strong><small>Panorama · Tiefe · cineastische Wirkung</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="asia" onclick="selectStudioBackground(10)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=900&q=85" alt="Japanische Tempelarchitektur">
+   <span class="background-card-copy"><strong>Tempel & Tradition</strong><small>Japanische Details · ruhige Atmosphäre</small></span>
+  </button>
+  <button type="button" class="background-card" data-bg-category="dream" onclick="selectStudioBackground(11)">
+   <img loading="lazy" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=85" alt="Surreale weite Naturkulisse">
+   <span class="background-card-copy"><strong>Traumhafte Weite</strong><small>Ungewöhnliche Perspektive · Fine-Art-Stimmung</small></span>
+  </button>
+ </div>
+ <p class="background-selection-status" id="backgroundSelectionStatus" aria-live="polite">Noch kein Hintergrund ausgewählt.</p>
+</section>
+
 <div class="categories" id="categoriesContainer"></div>
 <section id="selectionArea"><div class="selection-header"><h2 id="selectionTitle"></h2><button class="close-selection" onclick="closeSelection()" id="closeButton"></button></div><p class="hint" id="selectionHint"></p><div class="options" id="optionsContainer"></div></section>
 
@@ -3640,6 +3710,7 @@ function composeMasterPrompt(){
   const focus=document.getElementById("composerFocus")?.value||"";
 
   if(scene)extras.push("Umgebung und Hintergrund: "+scene);
+  if(window.studioBackgroundPrompt)extras.push("AUSGEWÄHLTER PREMIUM-HINTERGRUND: "+window.studioBackgroundPrompt);
   if(mood)extras.push("Bildstimmung: "+mood);
   if(framing)extras.push("Bildaufteilung: "+framing);
   if(focus)extras.push("Visueller Schwerpunkt: "+focus);
@@ -4414,6 +4485,89 @@ window.v25Clear=function(){
     setAtelierTab(tabs[i].dataset.atelierTab,true);
   });
   setAtelierTab('design',false);
+})();
+</script>
+
+
+
+<style id="v28-visual-signature-style">
+:root{--accent:#d4ad70}
+header{background:linear-gradient(120deg,rgba(13,16,22,.97),rgba(31,27,24,.96),rgba(12,18,24,.97));border-bottom:1px solid rgba(212,173,112,.42)}
+.name{color:#e2c18b}
+.atelier-welcome{background:linear-gradient(125deg,rgba(24,25,29,.97),rgba(44,36,27,.94))!important;border-color:rgba(212,173,112,.42)!important}
+.atelier-eyebrow,.v25-eyebrow{color:#d8b77e!important}
+.atelier-tab.is-active{background:linear-gradient(135deg,#80603a,#b18a52)!important;color:#fff!important}
+.atelier-card:hover{border-color:rgba(212,173,112,.8)!important}
+.background-gallery-panel{border-color:rgba(212,173,112,.38);background:linear-gradient(145deg,rgba(22,24,28,.97),rgba(30,27,25,.96))}
+.background-gallery-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.background-kicker{display:block;color:#d8b77e;font-size:10px;font-weight:800;letter-spacing:2px;margin-bottom:7px}
+.background-gallery-heading h2{margin:0 0 7px;font-size:22px}
+.background-gallery-heading p{margin:0;max-width:70ch}
+.background-clear{flex:none;width:auto;margin:0;padding:10px 12px;font-size:12px}
+.background-filter{display:flex;gap:8px;overflow-x:auto;padding:16px 0 12px;scrollbar-width:thin}
+.background-filter-btn{flex:0 0 auto;width:auto;margin:0;padding:9px 14px;border:1px solid #62533d;background:#242321;color:#eadcc4;border-radius:30px;font-size:13px}
+.background-filter-btn.active{background:linear-gradient(135deg,#80603a,#b18a52);border-color:#e4c28b;color:#fff}
+.background-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.background-card{position:relative;display:flex;flex-direction:column;overflow:hidden;width:100%;min-width:0;margin:0;padding:0;border:1px solid rgba(212,173,112,.25);border-radius:15px;background:#141518;color:#fff;text-align:left;transition:transform .18s,border-color .18s,box-shadow .18s}
+.background-card:hover{transform:translateY(-3px);border-color:#d4ad70;box-shadow:0 12px 26px rgba(0,0,0,.3)}
+.background-card img{display:block;width:100%;height:145px;object-fit:cover;background:#202020}
+.background-card-copy{display:flex;flex-direction:column;gap:4px;padding:10px 11px 12px}
+.background-card-copy strong{font-size:13px;line-height:1.3}
+.background-card-copy small{font-size:11px;color:#b9b2a7;line-height:1.35}
+.background-card.selected{border:2px solid #d8b77e;box-shadow:0 0 0 2px rgba(212,173,112,.22),0 0 22px rgba(212,173,112,.12)}
+.background-card.selected:after{content:"✓ Ausgewählt";position:absolute;top:8px;right:8px;padding:5px 8px;border-radius:20px;background:#b18a52;color:#fff;font-size:10px;font-weight:800}
+.background-selection-status{margin:13px 0 0;padding:11px 13px;border-radius:11px;background:rgba(212,173,112,.09);border:1px solid rgba(212,173,112,.2);color:#e7d4b4;font-size:12px}
+@media(max-width:680px){.background-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.background-card img{height:128px}}
+@media(max-width:430px){.background-gallery-heading{flex-direction:column}.background-clear{align-self:flex-start}.background-grid{gap:9px}.background-card img{height:112px}.background-card-copy{padding:9px}.background-card-copy strong{font-size:12px}.background-card-copy small{font-size:10px}}
+</style>
+<script id="v28-background-gallery">
+const STUDIO_BACKGROUNDS = [
+ {name:"Japan – stille Gassen",scene:"Traditionelle japanische Gasse mit authentischer Holzarchitektur, warmem Abendlicht, subtilen Laternen und räumlicher Tiefenwirkung",prompt:"Authentische japanische Altstadtgasse mit traditionellen Holzhäusern, feinen architektonischen Details, warmem Abendlicht, dezenten Laternen und atmosphärischer Tiefenstaffelung. Hochwertige Reisefotografie, natürliche Farben, glaubwürdige Perspektive."},
+ {name:"Japan – Pagode & Natur",scene:"Japanische Pagode in einer weitläufigen Berg- und Naturlandschaft",prompt:"Japanische Pagode harmonisch in eine weitläufige Naturlandschaft eingebettet, sanfte Bergsilhouetten, fein gestaffelte Vegetation, atmosphärische Luftperspektive und natürliches Licht. Hochwertige Landschaftsfotografie."},
+ {name:"Alpiner Bergsee",scene:"Kristallklarer alpiner Bergsee mit spiegelnden Bergen und ruhiger Atmosphäre",prompt:"Kristallklarer Bergsee mit präzisen Spiegelungen, majestätischen Alpen im Hintergrund, natürlicher Ufervegetation und feinen atmosphärischen Dunstschichten. Hochwertige cineastische Landschaftsfotografie."},
+ {name:"Weite Landschaft",scene:"Weite natürliche Landschaft mit sanften Übergängen, offenem Horizont und natürlicher Tiefenwirkung",prompt:"Weitläufige natürliche Landschaft mit klarer Staffelung von Vordergrund, Mittelgrund und Hintergrund, harmonischer Farbpalette, glaubwürdiger natürlicher Beleuchtung und großzügigem Horizont."},
+ {name:"Moderne Architektur",scene:"Moderne hochwertige Architektur mit klaren Linien, eleganten Materialien und ruhiger Komposition",prompt:"Hochwertige moderne Architektur mit präzisen geometrischen Linien, eleganten Materialien, ausgewogenen Proportionen und subtilen Licht-Schatten-Flächen. Editorial-Architekturfotografie."},
+ {name:"Monumentale Baukunst",scene:"Monumentale Architektur mit eindrucksvoller Perspektive und fein ausgearbeiteten Oberflächen",prompt:"Monumentale Architektur aus Stein und edlen Materialien, eindrucksvolle Perspektive, präzise Details, natürliche Alterung und starke räumliche Wirkung. Hochwertige Fine-Art-Architekturfotografie."},
+ {name:"Ozean & Wellen",scene:"Dramatische Meereslandschaft mit kraftvollen Wellen, Gischt und weitem Horizont",prompt:"Kraftvolle Meereswellen mit realistischer Gischt, feinen Wassertröpfchen, dynamischer Bewegung und weitem Horizont. Natürliches, dramatisches Licht und cineastische Meeresfotografie."},
+ {name:"Kosmische Bergwelt",scene:"Majestätische Bergsilhouette unter einem klaren Sternenhimmel",prompt:"Majestätische Bergsilhouette unter einem tiefen Sternenhimmel, fein abgestufte kosmische Lichtpunkte, klare atmosphärische Tiefe und dezente natürliche Lichtakzente. Epische Fine-Art-Nachtlandschaft."},
+ {name:"Magische Nacht",scene:"Geheimnisvolle Nachtlandschaft mit leuchtendem Himmel und sanften Lichtreflexen",prompt:"Geheimnisvolle Nachtlandschaft mit leuchtendem Himmel, sanften Lichtreflexen, dunklen Silhouetten und fein abgestuften atmosphärischen Ebenen. Poetische cineastische Stimmung, keine künstliche Überladung."},
+ {name:"Monumentale Berge",scene:"Monumentale Berglandschaft mit weitem Panorama und cineastischer Tiefenwirkung",prompt:"Monumentale Berglandschaft mit weitem Panorama, markanten Felsformationen, natürlicher Luftperspektive und dramatischer, aber glaubwürdiger Lichtführung. Hochwertige cineastische Landschaftsfotografie."},
+ {name:"Tempel & Tradition",scene:"Japanische Tempelarchitektur mit traditionellen Details und ruhiger Umgebung",prompt:"Japanische Tempelarchitektur mit authentischen traditionellen Details, ausgewogener Komposition, sorgfältig gestalteter Umgebung und weichem natürlichem Licht. Hochwertige Kultur- und Reisefotografie."},
+ {name:"Traumhafte Weite",scene:"Poetische weite Traumlandschaft mit ungewöhnlicher Perspektive und subtil surrealer Atmosphäre",prompt:"Poetische weite Landschaft mit ungewöhnlicher, aber glaubwürdiger Perspektive, subtil surrealer Atmosphäre, sanften Nebelschichten und fein abgestimmter Fine-Art-Farbpalette."}
+];
+function selectStudioBackground(index){
+ const item=STUDIO_BACKGROUNDS[index];if(!item)return;
+ window.studioBackgroundPrompt=item.prompt;
+ const scene=document.getElementById("composerScene");if(scene){
+  let option=[...scene.options].find(o=>o.value===item.scene||o.text===item.scene);
+  if(!option){option=document.createElement("option");option.value=item.scene;option.textContent=item.name;scene.appendChild(option);}
+  scene.value=item.scene;
+ }
+ document.querySelectorAll(".background-card").forEach((card,i)=>card.classList.toggle("selected",i===index));
+ const status=document.getElementById("backgroundSelectionStatus");if(status)status.textContent="✓ "+item.name+" ausgewählt – Hintergrundbeschreibung ist im Master-Prompt enthalten.";
+ if(typeof composeMasterPrompt==="function"){
+  const out=document.getElementById("promptOutput");if(out){out.value=composeMasterPrompt();if(typeof updateCharCount==="function")updateCharCount();}
+ }
+ if(typeof updateUI==="function")updateUI();
+}
+function clearStudioBackground(){
+ window.studioBackgroundPrompt="";
+ document.querySelectorAll(".background-card").forEach(card=>card.classList.remove("selected"));
+ const status=document.getElementById("backgroundSelectionStatus");if(status)status.textContent="Hintergrundauswahl entfernt.";
+ const scene=document.getElementById("composerScene");if(scene)scene.selectedIndex=0;
+ const out=document.getElementById("promptOutput");if(out&&typeof composeMasterPrompt==="function"){out.value=composeMasterPrompt();if(typeof updateCharCount==="function")updateCharCount();}
+}
+(function(){
+ const sceneSelect=document.getElementById("composerScene");
+ if(sceneSelect)sceneSelect.addEventListener("change",()=>{
+  if(window.studioBackgroundPrompt){window.studioBackgroundPrompt="";document.querySelectorAll(".background-card").forEach(card=>card.classList.remove("selected"));const status=document.getElementById("backgroundSelectionStatus");if(status)status.textContent="Eigener Hintergrund aus der Szenenauswahl übernommen.";}
+ });
+ const filters=[...document.querySelectorAll(".background-filter-btn")];
+ filters.forEach(btn=>btn.addEventListener("click",()=>{
+  filters.forEach(b=>b.classList.toggle("active",b===btn));
+  const category=btn.dataset.bgFilter;
+  document.querySelectorAll(".background-card").forEach(card=>{card.hidden=category!=="all"&&card.dataset.bgCategory!==category;});
+ }));
 })();
 </script>
 
